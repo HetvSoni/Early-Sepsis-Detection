@@ -1,0 +1,43 @@
+{
+  "threshold": 0.11,
+  "selection_reason": "highest precision among thresholds with recall >= 70%",
+  "validation_auroc": 0.8502416421908404,
+  "validation_auprc": 0.15627829887585748,
+  "best_iteration": 162,
+  "selected_threshold_metrics": {
+    "threshold": 0.11,
+    "precision": 0.06705949008498584,
+    "recall": 0.7072179732313576,
+    "specificity": 0.8191848692619549,
+    "f1": 0.12250305326129707,
+    "f2": 0.2430949212139137,
+    "tp": 2959.0,
+    "fp": 41166.0,
+    "fn": 1225.0,
+    "tn": 186503.0,
+    "positive_rate": 0.19031455275540968
+  },
+  "patient_level_summary": {
+    "n_patients": 6050,
+    "n_septic_patients": 440,
+    "n_nonseptic_patients": 5610,
+    "patient_level_sensitivity_any_alert": 0.9227272727272727,
+    "nonseptic_patient_false_alert_rate": 0.41853832442067734,
+    "median_lead_time_hours_detected": 26.0,
+    "mean_lead_time_hours_detected": 50.59605911330049
+  },
+  "dropped_columns": [
+    "HospAdmTime",
+    "SepsisLabel",
+    "dataset",
+    "future_sepsis_6h",
+    "hour_index",
+    "hours_in_icu",
+    "patient_id"
+  ],
+  "dropped_low_value_features": [
+    "DBP_slope_12h",
+    "DBP_slope_3h",
+    "DBP_slope_6h"
+  ]
+}

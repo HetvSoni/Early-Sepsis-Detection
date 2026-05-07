@@ -1,0 +1,78 @@
+{
+  "target_col": "SepsisLabel",
+  "feature_set_name": "D_full_features",
+  "n_features": 265,
+  "threshold": 0.05,
+  "require_consecutive_hours": 2,
+  "selection_reason": "Selected lowest false-alert policy with patient sensitivity >= 85% and nonseptic false-alert rate <= 50%.",
+  "selection_constraints": {
+    "min_patient_sensitivity": 0.85,
+    "max_nonseptic_false_alert_rate": 0.5
+  },
+  "selected_patient_threshold_metrics": {
+    "threshold": 0.05,
+    "consecutive_hours": 2.0,
+    "n_patients": 6050.0,
+    "n_septic_patients": 440.0,
+    "n_nonseptic_patients": 5610.0,
+    "patient_sensitivity_any_alert": 0.8613636363636363,
+    "nonseptic_false_alert_rate": 0.2841354723707665,
+    "alerted_patients_total": 1973.0,
+    "alerted_septic_patients": 379.0,
+    "alerted_nonseptic_patients": 1594.0,
+    "median_lead_time_hours_detected": 26.0,
+    "mean_lead_time_hours_detected": 48.94459102902375
+  },
+  "validation_auroc": 0.851734383758307,
+  "validation_auprc": 0.15774304275050507,
+  "validation_patient_summary": {
+    "n_patients": 6050,
+    "n_septic_patients": 440,
+    "n_nonseptic_patients": 5610,
+    "patient_sensitivity_any_alert": 0.8613636363636363,
+    "nonseptic_false_alert_rate": 0.2841354723707665,
+    "median_lead_time_hours_detected": 26.0,
+    "mean_lead_time_hours_detected": 48.94459102902375,
+    "alerted_patients": 1973
+  },
+  "best_iteration": 159,
+  "model_params": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 0.75,
+    "importance_type": "split",
+    "learning_rate": 0.03,
+    "max_depth": -1,
+    "min_child_samples": 250,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 2500,
+    "n_jobs": 4,
+    "num_leaves": 95,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 0.5,
+    "reg_lambda": 4.0,
+    "subsample": 0.8,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "max_bin": 127,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "scale_pos_weight": 2.3347429387759018
+  },
+  "dropped_columns": [
+    "HospAdmTime",
+    "SepsisLabel",
+    "dataset",
+    "future_sepsis_6h",
+    "hour_index",
+    "hours_in_icu",
+    "patient_id"
+  ],
+  "dropped_low_value_features": [
+    "DBP_slope_12h",
+    "DBP_slope_3h",
+    "DBP_slope_6h"
+  ]
+}

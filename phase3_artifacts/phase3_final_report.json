@@ -1,0 +1,188 @@
+{
+  "phase": "Phase 3 \u2014 Final evaluation",
+  "target_col": "SepsisLabel",
+  "phase2_artifacts_used": {
+    "model": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_model.pkl",
+    "feature_cols": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_feature_cols.json",
+    "threshold_policy": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_threshold_policy.json",
+    "phase2_summary": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\phase2_final_summary.json"
+  },
+  "split_integrity": {
+    "train_patients": 28235,
+    "validation_patients": 6050,
+    "test_patients": 6051,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "patient_independent": true,
+    "overlap_check_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\patient_overlap_check.csv"
+  },
+  "phase2_validation_reference": {
+    "validation_auroc": 0.851734383758307,
+    "validation_auprc": 0.15774304275050507,
+    "saved_policy": {
+      "threshold": 0.05,
+      "require_consecutive_hours": 2,
+      "validation_patient_summary": {
+        "n_patients": 6050,
+        "n_septic_patients": 440,
+        "n_nonseptic_patients": 5610,
+        "patient_sensitivity_any_alert": 0.8613636363636363,
+        "nonseptic_false_alert_rate": 0.2841354723707665,
+        "median_lead_time_hours_detected": 26.0,
+        "mean_lead_time_hours_detected": 48.94459102902375,
+        "alerted_patients": 1973
+      }
+    }
+  },
+  "test_discrimination": {
+    "auroc": 0.8561555015127138,
+    "auprc": 0.1714539428052237,
+    "brier_score": 0.017160490212097465,
+    "n_rows": 233758,
+    "n_patients": 6051,
+    "positive_row_rate": 0.018018634656354008
+  },
+  "benchmark_policy": {
+    "policy_name": "row_best_f2_validation",
+    "summary": {
+      "split": "test",
+      "policy_name": "row_best_f2_validation",
+      "threshold": 0.11,
+      "consecutive_hours": 1,
+      "row_precision": 0.11886045274543412,
+      "row_recall": 0.4774453941120608,
+      "row_specificity": 0.9350544117518929,
+      "row_npv": 0.9898496119240543,
+      "row_f1": 0.1903364724811888,
+      "row_f2": 0.29777593508455,
+      "row_tp": 2011,
+      "row_fp": 14908,
+      "row_fn": 2201,
+      "row_tn": 214638,
+      "row_alert_rate": 0.07237827154578667,
+      "n_patients": 6051,
+      "n_septic_patients": 440,
+      "n_nonseptic_patients": 5611,
+      "patient_sensitivity_any_alert": 0.725,
+      "patient_sensitivity_before_onset": 0.6590909090909091,
+      "nonseptic_false_alert_rate": 0.148101942612725,
+      "alerted_patients_total": 1150,
+      "alerted_septic_patients": 319,
+      "alerted_nonseptic_patients": 831,
+      "median_lead_time_hours_detected": 23.0,
+      "mean_lead_time_hours_detected": 45.156739811912225,
+      "detected_inside_6h_window_patients": 64,
+      "detected_earlier_than_6h_patients": 226,
+      "detected_late_patients": 29
+    }
+  },
+  "clinical_policy": {
+    "policy_name": "patient_balanced_validation",
+    "summary": {
+      "split": "test",
+      "policy_name": "patient_balanced_validation",
+      "threshold": 0.1,
+      "consecutive_hours": 1,
+      "row_precision": 0.11261118170266836,
+      "row_recall": 0.5049857549857549,
+      "row_specificity": 0.9269819556864419,
+      "row_npv": 0.9902964583236376,
+      "row_f1": 0.18415584415584413,
+      "row_f2": 0.2975990597716588,
+      "row_tp": 2127,
+      "row_fp": 16761,
+      "row_fn": 2085,
+      "row_tn": 212785,
+      "row_alert_rate": 0.08080151267550202,
+      "n_patients": 6051,
+      "n_septic_patients": 440,
+      "n_nonseptic_patients": 5611,
+      "patient_sensitivity_any_alert": 0.7545454545454545,
+      "patient_sensitivity_before_onset": 0.6863636363636364,
+      "nonseptic_false_alert_rate": 0.1677062912136874,
+      "alerted_patients_total": 1273,
+      "alerted_septic_patients": 332,
+      "alerted_nonseptic_patients": 941,
+      "median_lead_time_hours_detected": 23.0,
+      "mean_lead_time_hours_detected": 45.855421686746986,
+      "detected_inside_6h_window_patients": 62,
+      "detected_earlier_than_6h_patients": 240,
+      "detected_late_patients": 30
+    }
+  },
+  "primary_policy_used_for_plots": {
+    "policy_name": "patient_balanced_validation",
+    "summary": {
+      "split": "test",
+      "policy_name": "patient_balanced_validation",
+      "threshold": 0.1,
+      "consecutive_hours": 1,
+      "row_precision": 0.11261118170266836,
+      "row_recall": 0.5049857549857549,
+      "row_specificity": 0.9269819556864419,
+      "row_npv": 0.9902964583236376,
+      "row_f1": 0.18415584415584413,
+      "row_f2": 0.2975990597716588,
+      "row_tp": 2127,
+      "row_fp": 16761,
+      "row_fn": 2085,
+      "row_tn": 212785,
+      "row_alert_rate": 0.08080151267550202,
+      "n_patients": 6051,
+      "n_septic_patients": 440,
+      "n_nonseptic_patients": 5611,
+      "patient_sensitivity_any_alert": 0.7545454545454545,
+      "patient_sensitivity_before_onset": 0.6863636363636364,
+      "nonseptic_false_alert_rate": 0.1677062912136874,
+      "alerted_patients_total": 1273,
+      "alerted_septic_patients": 332,
+      "alerted_nonseptic_patients": 941,
+      "median_lead_time_hours_detected": 23.0,
+      "mean_lead_time_hours_detected": 45.855421686746986,
+      "detected_inside_6h_window_patients": 62,
+      "detected_earlier_than_6h_patients": 240,
+      "detected_late_patients": 30
+    }
+  },
+  "lead_time_summary_primary_policy": {
+    "policy_name": "patient_balanced_validation",
+    "n_detected_septic_patients": 332,
+    "lead_time_min": -3.0,
+    "lead_time_p10": 0.0,
+    "lead_time_p25": 6.0,
+    "lead_time_median": 23.0,
+    "lead_time_mean": 45.855421686746986,
+    "lead_time_p75": 71.0,
+    "lead_time_p90": 135.7000000000001,
+    "lead_time_max": 251.0
+  },
+  "physionet_style_utility": {
+    "note": "This is an internal PhysioNet-style patient-level utility approximation, not the official challenge score unless replaced with the original scorer.",
+    "utility_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\test_physionet_style_utility_by_policy.csv"
+  },
+  "setB_interpretation": {
+    "setb_file_exists": true,
+    "setb_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\processed\\test_setB_only.parquet",
+    "important_note": "Set-B-only evaluation is useful for subgroup/domain-style analysis. However, it should not automatically be described as a fully external hidden validation set unless the training split is confirmed to exclude Set-B patients and Set-B distribution.",
+    "dataset_distribution_available": true,
+    "dataset_distribution_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\dataset_distribution_by_split.csv"
+  },
+  "output_files": {
+    "all_policy_summary": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\phase3_all_policy_summary.csv",
+    "split_summary": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\phase3_split_discrimination_summary.csv",
+    "dual_policy_report": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\dual_policy_report.json",
+    "patient_overlap_check": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\patient_overlap_check.csv",
+    "setb_interpretation_note": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\setb_interpretation_note.json",
+    "physionet_style_utility": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\test_physionet_style_utility_by_policy.csv"
+  },
+  "setB_generalization": {
+    "auroc": 0.9425196203794874,
+    "auprc": 0.47275110103168166,
+    "brier_score": 0.010356260137125801,
+    "n_rows": 761995,
+    "n_patients": 20000,
+    "positive_row_rate": 0.014147074455869133,
+    "interpretation": "Reported as Set-B subgroup/domain analysis. Do not describe as hidden external test unless training exclusion is confirmed."
+  }
+}

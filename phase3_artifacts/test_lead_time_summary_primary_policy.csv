@@ -1,0 +1,2 @@
+policy_name,n_detected_septic_patients,lead_time_min,lead_time_p10,lead_time_p25,lead_time_median,lead_time_mean,lead_time_p75,lead_time_p90,lead_time_max
+patient_balanced_validation,332,-3.0,0.0,6.0,23.0,45.855421686746986,71.0,135.7000000000001,251.0

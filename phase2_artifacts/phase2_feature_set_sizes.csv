@@ -1,0 +1,6 @@
+feature_set,n_features
+A_basic_current,47
+B_basic_plus_missingness,156
+C_basic_missingness_3h6h_trends,231
+D_full_features,265
+E_full_without_time_shortcuts,263

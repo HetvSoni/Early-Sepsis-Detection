@@ -1,0 +1,2 @@
+feature_set,n_features,best_iteration,val_auc,val_auprc,best_f2,best_f2_threshold,precision_at_best_f2,recall_at_best_f2,specificity_at_best_f2,positive_rate_at_best_f2,training_minutes
+A_basic_current,47,145,0.8238922631230587,0.11290609795310048,0.2734624388167695,0.31,0.11134492789503002,0.4299713193116635,0.9369347605515024,0.06968639612168055,0.31647880872090656

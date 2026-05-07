@@ -1,0 +1,36 @@
+{
+  "target_col": "SepsisLabel",
+  "threshold": 0.65,
+  "selection_metric": "validation_f2",
+  "validation_auroc": 0.8520344649821916,
+  "validation_auprc": 0.1436133149582903,
+  "best_iteration": 254,
+  "row_level_best_threshold_metrics": {
+    "threshold": 0.65,
+    "precision": 0.11530147895335609,
+    "recall": 0.48446462715105165,
+    "specificity": 0.9316859124430643,
+    "f1": 0.18627090608344055,
+    "f2": 0.29534328010257604,
+    "tp": 2027.0,
+    "fp": 15553.0,
+    "fn": 2157.0,
+    "tn": 212116.0,
+    "positive_rate": 0.07582390566436492
+  },
+  "patient_level_summary": {
+    "n_patients": 6050,
+    "n_septic_patients": 440,
+    "patient_sensitivity_any_alert": 0.740909090909091,
+    "nonseptic_false_alert_rate": 0.1696969696969697,
+    "median_lead_hours_to_clinical_onset_detected": 21.0,
+    "mean_lead_hours_to_clinical_onset_detected": 47.15030674846626
+  },
+  "dropped_columns": [
+    "SepsisLabel",
+    "dataset",
+    "future_sepsis_6h",
+    "hour_index",
+    "patient_id"
+  ]
+}

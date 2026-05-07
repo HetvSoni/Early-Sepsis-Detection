@@ -1,0 +1,27 @@
+{
+  "saved_phase2_policy": {
+    "threshold": 0.05,
+    "consecutive_hours": 2,
+    "source": "final_threshold_policy.json",
+    "description": "Policy saved by Phase-2 threshold-selection cell."
+  },
+  "row_best_f2_validation": {
+    "threshold": 0.11,
+    "consecutive_hours": 1,
+    "source": "final_row_threshold_table_validation.csv",
+    "description": "Best validation row-level F2 threshold.",
+    "validation_f2": 0.298116840141989,
+    "validation_precision": 0.1200775475584635,
+    "validation_recall": 0.4737093690248566,
+    "validation_specificity": 0.9362056318602884
+  },
+  "patient_balanced_validation": {
+    "threshold": 0.1,
+    "consecutive_hours": 1,
+    "source": "final_patient_threshold_grid_validation.csv",
+    "description": "Balanced validation patient-level policy: sensitivity minus false-alert rate.",
+    "validation_patient_sensitivity": 0.7613636363636364,
+    "validation_false_alert_rate": 0.1600713012477718,
+    "validation_median_lead_time": 20.0
+  }
+}

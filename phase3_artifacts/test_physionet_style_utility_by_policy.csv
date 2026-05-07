@@ -1,0 +1,4 @@
+n_patients,n_septic_patients,n_nonseptic_patients,observed_utility,ideal_utility,worst_utility,normalized_physionet_style_utility,utility_params,policy_name,split
+6051,440,5611,-726.9111111111112,440.0,-880.0,0.11597643097643094,"{'dt_early': -12, 'dt_optimal': -6, 'dt_late': 3, 'max_u_tp': 1.0, 'min_u_fn': -2.0, 'u_fp_per_alert_hour': -0.05, 'u_tn': 0.0}",saved_phase2_policy,test
+6051,440,5611,-358.49444444444447,440.0,-880.0,0.3950799663299663,"{'dt_early': -12, 'dt_optimal': -6, 'dt_late': 3, 'max_u_tp': 1.0, 'min_u_fn': -2.0, 'u_fp_per_alert_hour': -0.05, 'u_tn': 0.0}",row_best_f2_validation,test
+6051,440,5611,-385.97777777777776,440.0,-880.0,0.3742592592592593,"{'dt_early': -12, 'dt_optimal': -6, 'dt_late': 3, 'max_u_tp': 1.0, 'min_u_fn': -2.0, 'u_fp_per_alert_hour': -0.05, 'u_tn': 0.0}",patient_balanced_validation,test

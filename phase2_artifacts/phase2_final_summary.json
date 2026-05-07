@@ -1,0 +1,23 @@
+{
+  "final_model_files": {
+    "pickle": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_model.pkl",
+    "lightgbm_text": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_model.txt",
+    "feature_cols": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_feature_cols.json",
+    "threshold_policy": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_threshold_policy.json",
+    "validation_predictions": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase2_artifacts\\final_val_predictions.parquet"
+  },
+  "final_validation_auroc": 0.851734383758307,
+  "final_validation_auprc": 0.15774304275050507,
+  "final_patient_summary": {
+    "n_patients": 6050,
+    "n_septic_patients": 440,
+    "n_nonseptic_patients": 5610,
+    "patient_sensitivity_any_alert": 0.8613636363636363,
+    "nonseptic_false_alert_rate": 0.2841354723707665,
+    "median_lead_time_hours_detected": 26.0,
+    "mean_lead_time_hours_detected": 48.94459102902375,
+    "alerted_patients": 1973
+  },
+  "threshold": 0.05,
+  "require_consecutive_hours": 2
+}

@@ -1,0 +1,7 @@
+{
+  "setb_file_exists": true,
+  "setb_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\processed\\test_setB_only.parquet",
+  "important_note": "Set-B-only evaluation is useful for subgroup/domain-style analysis. However, it should not automatically be described as a fully external hidden validation set unless the training split is confirmed to exclude Set-B patients and Set-B distribution.",
+  "dataset_distribution_available": true,
+  "dataset_distribution_file": "d:\\Project Work\\P5 - ICU_Sepsis_Detection\\Code\\phase3_artifacts\\dataset_distribution_by_split.csv"
+}
